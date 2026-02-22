@@ -1,0 +1,5 @@
+streamlit
+opencv-python
+numpy
+mediapipe==0.10.14
+pyttsx3
